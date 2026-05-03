@@ -18,7 +18,7 @@ We can do everything we need inside Posit Cloud, without installing [GitHub Desk
 7.  Click "New Project"
 8.  Click "New Project from Git repository"
 9.  Paste in the repo url
-10. Click "OK"
+10. Clicking "OK"
 11. Click the green plus sign (+) in the top left to create a new file
 12. Click "R Script"
 13. Save your R Script with the name `git.R`
@@ -61,4 +61,4 @@ quarto publish gh-pages
     b.  "Choose File" in the modal
 3.  Stage, commit, and push all of the files including `.github/workflows/publish.yml` as per the "Updating" instructions above
 
-If all goes according to plan, you will never need to run `quarto publish gh-pages` again for this repo because -- thanks to `.github/workflows/publish.yml` -- your site will be built and published whenever you update your site by pushing at least one commit to your repo using the "Updating" instructions above.
+If all goes according to plan, you will never need to run `quarto publish gh-pages` again for this repo because thanks to `.github/workflows/publish.yml` your site will be built and published whenever you update your site by pushing at least one commit to your repo using the "Updating" instructions above.
