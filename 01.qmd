@@ -134,59 +134,60 @@ Definitions: define the terms that are essential to this chapter.
 +-----------------------+----------------------------------------------+
 | Term                  | Definition                                   |
 +=======================+==============================================+
-| Anterior (or ventral) |                                              |
+| Anterior (or ventral) | Toward the front of the body                 |
 +-----------------------+----------------------------------------------+
-| Posterior (or dorsal) |                                              |
+| Posterior (or dorsal) | Toward the back of the body                  |
 +-----------------------+----------------------------------------------+
-| Superior (or cranial) |                                              |
+| Superior (or cranial) | Toward the head or upper part of the body    |
 +-----------------------+----------------------------------------------+
-| Inferior (or caudal)  |                                              |
+| Inferior (or caudal)  | Toward the lower part of the body            |
 +-----------------------+----------------------------------------------+
-| Lateral               |                                              |
+| Lateral               | Away from the midline of the body            |
 +-----------------------+----------------------------------------------+
-| Medial                |                                              |
+| Medial                | Toward the midline of the body               |
 +-----------------------+----------------------------------------------+
-| Proximal              |                                              |
+| Proximal              | Closer to the point of attachment/origin     |
 +-----------------------+----------------------------------------------+
-| Distal                |                                              |
+| Distal                | Farther from the point of attachment/origin  |
 +-----------------------+----------------------------------------------+
-| Superficial           |                                              |
+| Superficial           | Toward or at the body surface                |
 +-----------------------+----------------------------------------------+
-| Deep                  |                                              |
+| Deep                  | Away from the body surface; more internal    |
 +-----------------------+----------------------------------------------+
 
 ### Body Cavities
 
-+----------------+------------------------------------+
-| Term           | Definition                         |
-+================+====================================+
-| Cranial        |                                    |
-+----------------+------------------------------------+
-| Abdominal      |                                    |
-+----------------+------------------------------------+
-| Pericardial    |                                    |
-+----------------+------------------------------------+
-| Pleural        |                                    |
-+----------------+------------------------------------+
-| Ventral        |                                    |
-+----------------+------------------------------------+
++----------------+--------------------------------------------------------------+
+| Term           | Definition                                                   |
++================+==============================================================+
+| Cranial        | Cavity within the skull; houses the brain                   |
++----------------+--------------------------------------------------------------+
+| Abdominal      | Contains digestive organs such as the stomach and intestines|
++----------------+--------------------------------------------------------------+
+| Pericardial    | Surrounds the heart                                          |
++----------------+--------------------------------------------------------------+
+| Pleural        | Surrounds each lung                                          |
++----------------+--------------------------------------------------------------+
+| Ventral        | Anterior body cavity containing thoracic and abdominopelvic |
+|                | cavities                                                     |
++----------------+--------------------------------------------------------------+
 
 ### Body Planes
 
 +--------------------+----------------------------------------------+
 | Term               | Definition                                   |
 +====================+==============================================+
-| Sagittal plane     |                                              |
+| Sagittal plane     | Divides body into left and right portions    |
 +--------------------+----------------------------------------------+
-| Midsagittal plane  |                                              |
+| Midsagittal plane  | Divides body into equal left and right halves|
 +--------------------+----------------------------------------------+
-| Parasagittal plane |                                              |
+| Parasagittal plane | Divides body into unequal left and right parts|
 +--------------------+----------------------------------------------+
-| Frontal plane      |                                              |
+| Frontal plane      | Divides body into front and back portions    |
 +--------------------+----------------------------------------------+
-| Transverse plane   |                                              |
+| Transverse plane   | Divides body into upper and lower portions   |
 +--------------------+----------------------------------------------+
-| Oblique plane      |                                              |
+| Oblique plane      | Divides body at an angle                     |
 +--------------------+----------------------------------------------+
 
 ## **Prelab Activity 1.2**
